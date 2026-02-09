@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="w-full h-screen bg-zinc-900 text-white p-7 rounded-lg  flex-wrap ">
+        <div class="nav mb-10">
+            <a class="text-zinc-500 hover:text-white" href="/read">Read Users</a>
+        </div>
+        <h1 class="text3xl text-white mb-4">Update User</h1>
+        <form action="/update/<%=user._id%> " method="POST">
+            <input name="name" value="<%=user.name %>" type="text" placeholder="Enter your name" class="w-75 px-4 py-4 rounded-lg border-2 border-white bg-transparent text-white mb-4">
+            <input name="email" type="text" value="<%= user.email %>" placeholder="Enter your email" class="w-75 px-4 py-4 rounded-lg border-2 border-white bg-transparent text-white mb-4">
+            <input name="image" type="text" value="<%=user.image%>" placeholder="Enter imageurl" class="w-75 px-4 py-4 rounded-lg border-2 border-white bg-transparent text-white mb-4">
+            <input name="submit" type="submit" value="Update User" class="px-4 py-4 rounded-lg bg-yellow-500 text-white cursor-pointer flex">
+        </form>
+    </div>
+</body>
+</html>
